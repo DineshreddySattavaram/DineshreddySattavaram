@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Dinesh Reddy Sattavaram
 
-<!--
-**DineshreddySattavaram/DineshreddySattavaram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | SQL | Python | Power BI | Tableau | Advanced Excel
 
-Here are some ideas to get you started:
+I'm a data analytics professional with a background in manufacturing operations, business reporting, and data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with data, exploring trends, building dashboards, and presenting insights that support business decisions.
+
+## Technical Skills
+
+- SQL: MySQL, Joins, CTEs, Window Functions
+- Python: Pandas, NumPy
+- Power BI: Data Visualization, Dashboard Development
+- Tableau: Data Visualization, Interactive Dashboards
+- Advanced Excel: PivotTables, Power Query, Dashboard Development
+
+## My Projects
+
+- MySQL Classic Models Data Analysis
+- Swiggy Restaurant Analysis using Power BI
+- Superstore Sales Analysis using Tableau
+- Bank Customer Churn Analysis using Excel
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/dineshreddy-sattavaram/)
+
+Location: Hyderabad, India
